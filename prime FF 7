@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prime FF Gaming</title>
+
+<style>
+body{
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+header{
+background:red;
+padding:20px;
+font-size:30px;
+}
+
+.video{
+margin-top:30px;
+}
+
+button{
+padding:10px 20px;
+background:red;
+color:white;
+border:none;
+border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+Prime FF Gaming 🎮
+</header>
+
+<h2>Welcome To My Gaming Website</h2>
+
+<div class="video">
+
+<iframe width="300" height="200"
+src="https://www.youtube.com/embed/YOURVIDEOID">
+</iframe>
+
+</div>
+
+<br>
+
+<button>Subscribe</button>
+
+</body>
+</html>
