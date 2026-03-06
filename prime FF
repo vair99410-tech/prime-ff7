@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prime FF Gaming</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+header{
+background:#111827;
+padding:20px;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+}
+
+.hero{
+padding:50px;
+background:linear-gradient(90deg,#ff0000,#ff7300);
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.videos{
+padding:40px;
+}
+
+iframe{
+border-radius:10px;
+}
+
+.subscribe{
+margin-top:20px;
+}
+
+button{
+background:red;
+border:none;
+padding:12px 25px;
+color:white;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+footer{
+background:#111827;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+🎮 Prime FF Gaming
+<nav>
+<a href="#">Home</a>
+<a href="#">Videos</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+
+<h1>Welcome To Prime FF Gaming</h1>
+<p>Funny Free Fire Gameplay & Viral Gaming Videos</p>
+
+<div class="subscribe">
+<button>Subscribe</button>
+</div>
+
+</div>
+
+<div class="videos">
+
+<h2>Latest Video</h2>
+
+<iframe width="320" height="200"
+src="https://www.youtube.com/embed/YOURVIDEOID">
+</iframe>
+
+</div>
+
+<footer>
+
+<p>© 2026 Prime FF Gaming</p>
+
+</footer>
+
+</body>
+</html>
